@@ -37,6 +37,7 @@ jobs:
         run: |
           mkdir -p site-output/MutiAgent4Fraud
           mkdir -p site-output/StepGuard
+          mkdir -p site-output/social-simulation
           # Copy homepage (root files)
           cp index.html site-output/
           cp stylesheet.css site-output/
@@ -44,6 +45,7 @@ jobs:
           # Copy project pages
           cp -r MutiAgent4Fraud/dist/* site-output/MutiAgent4Fraud/
           cp -r StepGuard/* site-output/StepGuard/
+          cp -r social-simulation/* site-output/social-simulation/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
