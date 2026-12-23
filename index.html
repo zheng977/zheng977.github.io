@@ -8,7 +8,7 @@
     <meta name="author" content="Zhijie Zheng">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261223">
     
   </head>
 
@@ -18,46 +18,37 @@
         <td style="padding:0px">
 
           <!-- ==================== Profile ==================== -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Zhijie Zheng  (郑志杰)
-                </p>
-                <p>
-                  I’m an incoming PhD student at <a href="https://www.hku.hk/">HKU</a>, advised by Prof. <a href="https://stevenyzzhang.github.io/website/">Yanzhe Zhang</a> <span style="white-space:nowrap">(my idol 🤩).</span>
-                </p>
-                <p>
-                  During my undergraduate studies at <a href="https://www.buaa.edu.cn/">Beihang University</a>, I’ve been fortunate to work with Prof. <a href="https://lucassheng.github.io/">Lu Sheng</a> and Prof. <a href="https://amandajshao.github.io/">Jing Shao</a>.
-                </p>
-                <p>
-                  My research focuses on <strong>AI simulation</strong>, <strong>safety</strong>, and <strong>alignment</strong>.
-                </p>
-                <p>
-                  Feel free to send me a message on <a href="images/wechat.jpg" aria-haspopup="dialog" onclick="const dialog = document.getElementById('wechat'); if (dialog.showModal) { dialog.showModal(); return false; }">WeChat</a>.
-                </p>
-                <dialog id="wechat" aria-labelledby="wechat-title" style="border:0;border-radius:12px;text-align:center;padding:16px;" onclick="if (event.target === this) this.close()">
-                  <strong id="wechat-title">WeChat</strong>
-                  <img src="images/wechat.jpg" alt="Zhijie Zheng’s WeChat QR code" style="display:block;width:min(360px,78vw,58vh);height:auto;margin:4px auto;">
-                  <form method="dialog"><button style="font:inherit;cursor:pointer;color:#1772d0;background:none;border:none;padding:6px 16px;">Close</button></form>
-                </dialog>
-                <p style="text-align:center">
-                  <a href="mailto:zhengzhijie@buaa.edu.cn">Email</a> &nbsp;/&nbsp;
-                  <a href="https://scholar.google.com/citations?user=5RrzyaoAAAAJ">Google Scholar</a> &nbsp;/&nbsp;
-                  <a href="https://github.com/zheng977">Github</a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:25%;max-width:25%;text-align:center;vertical-align:middle">
-                <a href="images/profile.jpg?v=20260928"><img style="width:100%;max-width:170px;object-fit: cover; border-radius: 8px;" alt="profile avatar" src="images/profile.jpg?v=20260928" class="hoverZoomLink"></a>
-                <br>
-                <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fzheng977.github.io%2Fhome" style="display:inline-block;margin-top:10px;">
-                  <span id="visitor-stats-label">Visitor stats</span>
-                  <img id="visitor-badge" alt="Visitors" data-src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fzheng977.github.io%2Fhome&amp;label=Visitors&amp;labelColor=%231772d0&amp;countColor=%232196F3" hidden>
-                </a>
-                <small id="visitor-count-notice" style="display:block;margin-top:5px;color:#666;font-size:11px;" hidden></small>
-              </td>
-            </tr>
-          </tbody></table>
+          <header class="profile">
+            <div class="bio">
+              <h1>Zhijie Zheng | <span lang="zh">郑志杰</span></h1>
+              <p>
+                I’m an incoming PhD student at <a href="https://www.hku.hk/">HKU</a>, advised by Prof. <a href="https://stevenyzzhang.github.io/website/">Yanzhe Zhang</a> <span style="white-space:nowrap">(my idol 🤩).</span>
+                During my undergraduate studies at <a href="https://www.buaa.edu.cn/">Beihang University</a>, I’ve been fortunate to work with Prof. <a href="https://lucassheng.github.io/">Lu Sheng</a> and Prof. <a href="https://amandajshao.github.io/">Jing Shao</a>.
+                My research focuses on AI simulation, safety, and alignment.
+                <em>I’m always happy to discuss research or collaborate. Feel free to reach out by email or on WeChat!</em>
+              </p>
+              <nav aria-label="Contact and profiles">
+                <a href="mailto:zhengzhijie@buaa.edu.cn">Email</a> /
+                <a href="https://scholar.google.com/citations?user=5RrzyaoAAAAJ">Google Scholar</a> /
+                <a href="https://github.com/zheng977">GitHub</a> /
+                <a href="images/wechat.jpg" aria-haspopup="dialog" onclick="const dialog = document.getElementById('wechat'); if (dialog.showModal) { dialog.showModal(); return false; }">WeChat</a>
+              </nav>
+              <dialog id="wechat" aria-labelledby="wechat-title" style="border:0;border-radius:12px;text-align:center;padding:16px;" onclick="if (event.target === this) this.close()">
+                <strong id="wechat-title">WeChat</strong>
+                <img src="images/wechat.jpg" alt="Zhijie Zheng’s WeChat QR code" style="display:block;width:min(360px,78vw,58vh);height:auto;margin:4px auto;">
+                <form method="dialog"><button style="font:inherit;cursor:pointer;color:#1772d0;background:none;border:none;padding:6px 16px;">Close</button></form>
+              </dialog>
+            </div>
+            <div class="portrait">
+              <a href="images/profile.jpg?v=20260928"><img alt="profile avatar" src="images/profile.jpg?v=20260928" class="hoverZoomLink"></a>
+              <br>
+              <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fzheng977.github.io%2Fhome" style="display:inline-block;margin-top:10px;">
+                <span id="visitor-stats-label">Visitor stats</span>
+                <img id="visitor-badge" alt="Visitors" data-src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fzheng977.github.io%2Fhome&amp;label=Visitors&amp;labelColor=%231772d0&amp;countColor=%232196F3" hidden>
+              </a>
+              <small id="visitor-count-notice" style="display:block;margin-top:5px;color:#666;font-size:11px;" hidden></small>
+            </div>
+          </header>
 
           <!-- ==================== News ==================== -->
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>

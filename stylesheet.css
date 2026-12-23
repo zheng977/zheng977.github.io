@@ -102,11 +102,85 @@ h2 {
   font-weight: 700;
 }
 
-.name {
-  padding-top: 20px;
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 170px;
+  gap: 32px;
+  align-items: center;
+  padding: 40px 16px 24px;
+}
+
+.profile h1 {
+  margin: 0 0 20px;
+  font-size: clamp(23px, 7.5vw, 30px);
+  font-weight: 400;
+  text-align: center;
+}
+
+.bio p, .bio nav {
   margin: 0;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 32px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.bio p {
+  text-align: justify;
+}
+
+.profile a {
+  color: #009ed2;
+  font-size: inherit;
+}
+
+.profile a:hover, .profile a:focus {
+  color: #ce6900;
+  text-decoration: underline;
+}
+
+.bio em {
+  color: #ec860c;
+  font-weight: 700;
+}
+
+.bio nav, .portrait {
+  text-align: center;
+}
+
+.bio nav {
+  margin-top: 18px;
+  word-spacing: 3px;
+}
+
+.bio nav a {
+  white-space: nowrap;
+  word-spacing: normal;
+}
+
+.portrait .hoverZoomLink {
+  width: 100%;
+  max-width: 170px;
+  border-radius: 8px;
+}
+
+@media (max-width: 680px) {
+  .profile {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 24px 10px 12px;
+  }
+
+  .bio p {
+    text-align: left;
+  }
+
+  .bio nav {
+    font-size: clamp(12px, 3.8vw, 16px);
+    word-spacing: 0;
+  }
+
+  .portrait .hoverZoomLink {
+    width: 96px;
+  }
 }
 
 .one {
