@@ -5,12 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="StepGuard is a 4B step-level guard for LLM agents, trained with StepGen and Balance-GRPO."
+      content="Open-source 4B guardrail for real-time agent safety and trajectory auditing."
     >
+    <meta name="keywords" content="agent safety, agent auditing, guardrails, LLM agents, AI security, tool-use safety">
+    <link rel="canonical" href="https://zheng977.github.io/StepGuard/">
     <meta property="og:title" content="StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety-Utility Balancing">
     <meta
       property="og:description"
-      content="Pre-execution guarding and trajectory auditing for tool-using LLM agents."
+      content="Open-source 4B guardrail for real-time agent safety and trajectory auditing."
     >
     <meta property="og:image" content="https://zheng977.github.io/StepGuard/assets/method.png">
     <title>StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety-Utility Balancing</title>
@@ -64,10 +66,13 @@
             >
               <span class="icon">🤗</span> StepGuard
             </a>
+            <a class="button" href="https://huggingface.co/datasets/ninty-seven/stepguard_data">
+              <span class="icon">📊</span> Data
+            </a>
           </nav>
 
           <div class="slogan">
-            Guarding agent actions before execution — with <strong>StepGuard</strong>
+            Open-source 4B guardrail for real-time agent safety and trajectory auditing.
           </div>
         </div>
       </section>
@@ -445,9 +450,9 @@
         <div class="container release">
           <h2 id="release-title">Release</h2>
           <p>
-            The paper, model checkpoint, and evaluation code are publicly
-            available. The training corpus and StepGen engine are planned for a
-            future release.
+            The paper, model checkpoint, evaluation code, and final training
+            corpus are publicly available. <a href="https://huggingface.co/datasets/ninty-seven/stepguard_data">StepGuard-Data</a>
+            contains 3,000 SFT and 4,000 RL examples.
           </p>
           <a class="button" href="https://github.com/zheng977/StepGuard">
             Follow the GitHub repository
